@@ -1,4 +1,5 @@
 - wss://bbw-nostr.xyz
+- wss://nostr.xxi.quest
 - wss://nostr.hifish.org
 - wss://nostr.oxtr.dev
 - wss://nostr.mom
